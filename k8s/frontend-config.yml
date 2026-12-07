@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: boutique
+  labels:
+    service: frontend-config
+data:
+  PRODUCT_CATALOG_SERVICE_ADDR: "catalog-service:3550"
+  CURRENCY_SERVICE_ADDR: "currency-service:7000"
+  CART_SERVICE_ADDR: "cart-service:7070"
+  RECOMMENDATION_SERVICE_ADDR: "re:8080"
+  SHIPPING_SERVICE_ADDR: "sh:50051"
+  CHECKOUT_SERVICE_ADDR: "ch:5050"
+  AD_SERVICE_ADDR: "ad:9555"
+  SHOPPING_ASSISTANT_SERVICE_ADDR: "sh:80"

@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: cart
-        image: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/cartservice:v0.10.7
+        image: mahmoudaltalbawy10/cartservice:ab12e8f
         ports:
           - containerPort: 7070
         env:

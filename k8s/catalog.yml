@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: catalog
-        image: mahmoudaltalbawy10/productcatalogservice:d487aaf
+        image: mahmoudaltalbawy10/productcatalogservice:5eb12a5
         ports:
           - containerPort: 3550
         env:

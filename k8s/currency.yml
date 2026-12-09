@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: currency
-        image: mahmoudaltalbawy10/currencyservice:55f0a6e
+        image: mahmoudaltalbawy10/currencyservice:860f2c8
         ports:
           - containerPort: 7000
         env:

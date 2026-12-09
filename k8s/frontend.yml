@@ -23,7 +23,7 @@ spec:
       containers:
       - name: frontend
 
-        image: mahmoudaltalbawy10/frontend:073fa47
+        image: mahmoudaltalbawy10/frontend:5eb12a5
 
         ports:
           - containerPort: 8080

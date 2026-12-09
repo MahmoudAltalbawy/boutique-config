@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: redis
+  namespace: boutique
+  labels:
+    service: redis
+spec:
+  podSelector:
+    matchLabels:
+      service: redis
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          service: cart
+    ports:
+    - protocol: TCP
+      port: 6379

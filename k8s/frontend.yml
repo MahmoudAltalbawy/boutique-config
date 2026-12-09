@@ -22,7 +22,9 @@ spec:
         runAsGroup: 10001
       containers:
       - name: frontend
+
         image: mahmoudaltalbawy10/frontend:073fa47
+
         ports:
           - containerPort: 8080
         env:

@@ -1,0 +1,15 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: pipe-servant
+  namespace: boutique
+  labels:
+    service: pipe-servant
+subjects:
+- kind: ServiceAccount
+  name: jenkins
+  namespace: boutique
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: pipe-servant

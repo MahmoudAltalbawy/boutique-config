@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: catalog
+  namespace: boutique
+  labels:
+    service: catalog
+spec:
+  podSelector:
+    matchLabels:
+      service: catalog
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          service: frontend
+    ports:
+    - protocol: TCP
+      port: 3550

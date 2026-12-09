@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: jenkins
+  namespace: boutique
+  labels:
+    service: jenkins
+automountServiceAccountToken: false

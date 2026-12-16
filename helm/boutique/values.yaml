@@ -1,6 +1,6 @@
 frontend:
   image:
-    repository: mahmoudaltalbawy10/frontend
+    repository: mahmoudaltalbawy10/frontend55
     tag: aa75f4c
     pullPolicy: IfNotPresent
 

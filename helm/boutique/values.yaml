@@ -11,7 +11,7 @@ cart:
 catalog:
   image:
     repository: mahmoudaltalbawy10/productcatalogservice
-    tag: aa75f4c
+    tag: "715f553"
     pullPolicy: IfNotPresent
 currency:
   image:

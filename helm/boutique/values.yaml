@@ -6,7 +6,7 @@ frontend:
 cart:
   image:
     repository: mahmoudaltalbawy10/cartservice
-    tag: aa75f4c
+    tag: "089ba65"
     pullPolicy: IfNotPresent
 catalog:
   image:

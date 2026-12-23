@@ -3,6 +3,21 @@ frontend:
     repository: mahmoudaltalbawy10/frontend
     tag: aa75f4c
     pullPolicy: IfNotPresent
+cart:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: aa75f4c
+    pullPolicy: IfNotPresent
+catalog:
+  image:
+    repository: mahmoudaltalbawy10/productcatalogservice
+    tag: aa75f4c
+    pullPolicy: IfNotPresent
+currency:
+  image:
+    repository: mahmoudaltalbawy10/currencyservice
+    tag: aa75f4c
+    pullPolicy: IfNotPresent
 
 
 replicaCount: 2

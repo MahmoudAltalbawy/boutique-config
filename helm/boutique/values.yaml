@@ -16,7 +16,7 @@ catalog:
 currency:
   image:
     repository: mahmoudaltalbawy10/currencyservice
-    tag: aa75f4c
+    tag: "1711c2d"
     pullPolicy: IfNotPresent
 
 

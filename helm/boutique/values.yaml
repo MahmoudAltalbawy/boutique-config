@@ -1,7 +1,7 @@
 frontend:
   image:
     repository: mahmoudaltalbawy10/frontend
-    tag: aa75f4c
+    tag: "089ba65"
     pullPolicy: IfNotPresent
 cart:
   image:

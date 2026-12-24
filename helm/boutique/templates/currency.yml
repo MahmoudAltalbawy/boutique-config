@@ -6,7 +6,7 @@ metadata:
   labels:
     service: currency
 spec:
-  replicas: 1
+  replicas: {{ .Values.replicaCount }}
   selector:
     matchLabels:
       service: currency
@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: currency
-        image: mahmoudaltalbawy10/currencyservice:a357a80
+        image: "{{ .Values.currency.image.repository }}:{{ .Values.currency.image.tag }}"
         ports:
           - containerPort: 7000
         env:

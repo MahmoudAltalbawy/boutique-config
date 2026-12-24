@@ -6,7 +6,7 @@ metadata:
   labels:
     service: catalog
 spec:
-  replicas: 1
+  replicas: {{ .Values.replicaCount }}
   selector:
     matchLabels:
       service: catalog
@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: catalog
-        image: mahmoudaltalbawy10/productcatalogservice:aa75f4c
+        image: "{{ .Values.catalog.image.repository }}:{{ .Values.catalog.image.tag }}"
         ports:
           - containerPort: 3550
         env:

@@ -1,6 +1,6 @@
 frontend:
   image:
-    repository: mahmoudaltalbawy10/fronten
+    repository: mahmoudaltalbawy10/frontend
     tag: "01bb6d5"
     pullPolicy: IfNotPresent
 cart:

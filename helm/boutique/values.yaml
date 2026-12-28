@@ -18,6 +18,44 @@ currency:
     repository: mahmoudaltalbawy10/currencyservice
     tag: "1711c2d"
     pullPolicy: IfNotPresent
+shipping:
+  image:
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/shippingservice
+    tag: "v0.10.8"
+    pullPolicy: IfNotPresent
+ad:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+checkout:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+email:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+payment:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+recommendation:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+loadgenerator:
+  image:
+    repository: mahmoudaltalbawy10/cartservice
+    tag: "089ba65"
+    pullPolicy: IfNotPresent
+
+
+
 
 
 replicaCount: 1

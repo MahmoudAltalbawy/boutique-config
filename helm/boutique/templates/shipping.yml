@@ -22,7 +22,7 @@ spec:
         runAsGroup: 10001
       containers:
       - name: shipping
-        image: "{{ .Values.shiping.image.repository }}:{{ .Values.shipping.image.tag }}"
+        image: "{{ .Values.shipping.image.repository }}:{{ .Values.shipping.image.tag }}"
         ports:
           - containerPort: 50051
         env:

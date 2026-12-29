@@ -1,14 +1,14 @@
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
-  name: currency
+  name: checkout
   namespace: boutique
   labels:
-    service: currency
+    service: checkout
 spec:
   podSelector:
     matchLabels:
-      service: currency
+      service: checkout
   policyTypes:
   - Ingress
   - Egress

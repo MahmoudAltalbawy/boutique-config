@@ -43,6 +43,14 @@ spec:
     - protocol: TCP
       port: 7070
   - to:
+    - podSelector:
+        matchLabels:
+          service: shipping
+    ports:
+    - protocol: TCP
+      port: 50051
+
+  - to:
     - namespaceSelector:
         matchLabels:
           kubernetes.io/metadata.name: kube-system

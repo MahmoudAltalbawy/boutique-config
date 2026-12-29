@@ -30,8 +30,8 @@ ad:
     pullPolicy: IfNotPresent
 checkout:
   image:
-    repository: mahmoudaltalbawy10/cartservice
-    tag: "089ba65"
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice
+    tag: "v0.10.8"
     pullPolicy: IfNotPresent
 email:
   image:
@@ -48,7 +48,7 @@ recommendation:
     repository: mahmoudaltalbawy10/cartservice
     tag: "089ba65"
     pullPolicy: IfNotPresent
-loadgenerator:
+shoppingassistant:
   image:
     repository: mahmoudaltalbawy10/cartservice
     tag: "089ba65"

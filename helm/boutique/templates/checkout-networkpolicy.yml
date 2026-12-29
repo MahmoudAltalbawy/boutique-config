@@ -20,3 +20,53 @@ spec:
     ports:
     - protocol: TCP
       port: 5050
+
+  egress:
+  - to:
+    - podSelector:
+        matchLabels:
+          service: shipping
+    ports:
+    - protocol: TCP
+      port: 50051
+  - to:
+    - podSelector:
+        matchLabels:
+          service: catalog
+    ports:
+    - protocol: TCP
+      port: 3550
+  - to:
+    - podSelector:
+        matchLabels:
+          service: payment
+    ports:
+    - protocol: TCP
+      port: 50051
+
+  - to:
+    - podSelector:
+        matchLabels:
+          service: email
+    ports:
+    - protocol: TCP
+      port: 5000
+  - to:
+    - podSelector:
+        matchLabels:
+          service: currency
+    ports:
+    - protocol: TCP
+      port: 7000
+  - to:
+    - podSelector:
+        matchLabels:
+          service: cart
+    ports:
+    - protocol: TCP
+      port: 7070
+
+
+
+
+

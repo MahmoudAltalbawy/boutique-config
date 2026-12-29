@@ -20,6 +20,14 @@ spec:
     ports:
     - protocol: TCP
       port: 7070
+  - from:
+    - podSelector:
+        matchLabels:
+          service: checkout
+    ports:
+    - protocol: TCP
+      port: 7070
+
   egress:
   - to:
     - podSelector:

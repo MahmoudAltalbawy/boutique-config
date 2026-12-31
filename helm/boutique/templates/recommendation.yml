@@ -14,6 +14,13 @@ spec:
     metadata:
       labels:
         service: recommendation
+    spec:
+      terminationGracePeriodSeconds: 5
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+      containers:
       - name: recommendation
         image: "{{ .Values.recommendation.image.repository }}:{{ .Values.recommendation.image.tag }}"
         ports:

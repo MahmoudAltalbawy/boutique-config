@@ -21,7 +21,7 @@ spec:
         runAsUser: 10001
         runAsGroup: 10001
       containers:
-      - name: currency
+      - name: ad
         image: "{{ .Values.ad.image.repository }}:{{ .Values.ad.image.tag }}"
         ports:
           - containerPort: 9555

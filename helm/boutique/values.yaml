@@ -40,8 +40,8 @@ email:
     pullPolicy: IfNotPresent
 payment:
   image:
-    repository: mahmoudaltalbawy10/cartservice
-    tag: "089ba65"
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
+    tag: "v0.10.8"
     pullPolicy: IfNotPresent
 recommendation:
   image:

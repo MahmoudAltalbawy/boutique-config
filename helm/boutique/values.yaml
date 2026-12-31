@@ -41,7 +41,7 @@ email:
 payment:
   image:
     repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
-    tag: "089ba65"
+    tag: "v0.10.8"
     pullPolicy: IfNotPresent
 
 

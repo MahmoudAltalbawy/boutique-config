@@ -40,7 +40,7 @@ email:
     pullPolicy: IfNotPresent
 payment:
   image:
-    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservic
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
     tag: "089ba65"
     pullPolicy: IfNotPresent
 

@@ -50,7 +50,7 @@ spec:
           service: email
     ports:
     - protocol: TCP
-      port: 5000
+      port: 8080
   - to:
     - podSelector:
         matchLabels:

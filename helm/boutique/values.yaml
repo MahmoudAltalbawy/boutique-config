@@ -35,21 +35,12 @@ checkout:
     pullPolicy: IfNotPresent
 email:
   image:
-    repository: mahmoudaltalbawy10/cartservice
-    tag: "089ba65"
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice
+    tag: "v0.10.8"
     pullPolicy: IfNotPresent
 payment:
   image:
-    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
-    tag: "v0.10.8"
-    pullPolicy: IfNotPresent
-recommendation:
-  image:
-    repository: mahmoudaltalbawy10/cartservice
-    tag: "089ba65"
-    pullPolicy: IfNotPresent
-shoppingassistant:
-  image:
+    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservicus-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice  image:
     repository: mahmoudaltalbawy10/cartservice
     tag: "089ba65"
     pullPolicy: IfNotPresent

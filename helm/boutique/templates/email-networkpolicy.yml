@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: email
+  namespace: boutique
+  labels:
+    service: email
+spec:
+  podSelector:
+    matchLabels:
+      service: email
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          service: checkout
+    ports:
+    - protocol: TCP
+      port: 8080

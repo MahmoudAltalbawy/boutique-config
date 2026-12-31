@@ -35,7 +35,7 @@ spec:
         - name: PAYMENT_SERVICE_ADDR
           value: "payment-service:50051"
         - name: EMAIL_SERVICE_ADDR
-          value: "email-service:5000"
+          value: "email-service:8080"
         - name: CURRENCY_SERVICE_ADDR
           value: "currency-service:7000"
         - name: CART_SERVICE_ADDR

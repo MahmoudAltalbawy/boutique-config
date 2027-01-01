@@ -30,7 +30,7 @@ ad:
     pullPolicy: IfNotPresent
 checkout:
   image:
-    repository: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice
+    repository: mahmoudaltalbawy10/checkoutservice
     tag: "1247dc8"
     pullPolicy: IfNotPresent
 email:

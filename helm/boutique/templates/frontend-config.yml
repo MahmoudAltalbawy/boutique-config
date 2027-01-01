@@ -13,3 +13,4 @@ data:
   SHIPPING_SERVICE_ADDR: "shipping-service:50051"
   CHECKOUT_SERVICE_ADDR: "checkout-service:5050"
   AD_SERVICE_ADDR: "ad-service:9555"
+  SHOPPING_ASSISTANT_SERVICE_ADDR: "shoppingassistantservice:80"

@@ -27,4 +27,12 @@ spec:
     ports:
     - protocol: TCP
       port: 3550
+  - from:
+    - podSelector:
+        matchLabels:
+          service: recommendation
+    ports:
+    - protocol: TCP
+      port: 3550
+
 
